@@ -1,0 +1,222 @@
+{
+  "apps": {
+    "290f2688e3e6a01955728673a6e85bd97c53c753": {
+      "appKey": "290f2688e3e6a01955728673a6e85bd97c53c753",
+      "canonicalUrl": "https://xtremexmartialarts.com",
+      "sourceHost": "xtremexmartialarts.com",
+      "appName": "Xtremex",
+      "slug": "xtremexmartialarts-com-xtremexmartialart",
+      "androidPackage": "com.xtremexmartialarts.xtremexmartialarts",
+      "versionCode": 46,
+      "versionName": "1.0.46",
+      "releaseName": "Xtremex 1.0.46",
+      "updatedAt": "2026-05-09T17:43:05.971Z",
+      "signing": {
+        "storeFile": "D:\\url to app\\backend\\data\\signing\\com.xtremexmartialarts.xtremexmartialarts\\upload-keystore.jks",
+        "storePassword": "ef5a85323708d3c435d7",
+        "keyAlias": "upload",
+        "keyPassword": "619bfc95561df1e2fe19",
+        "generated": true,
+        "createdAt": "2026-04-24T19:24:02.314Z"
+      }
+    },
+    "b36cf437ddacbd73a1a05eda62084da73f7f10a8": {
+      "appKey": "b36cf437ddacbd73a1a05eda62084da73f7f10a8",
+      "canonicalUrl": "https://copypaste.me",
+      "sourceHost": "copypaste.me",
+      "appName": "CopypasteMeFrictionlessSharingBetweenDev",
+      "slug": "copypaste-me-copypaste",
+      "androidPackage": "me.copypaste.copypaste",
+      "versionCode": 1,
+      "versionName": "1.0.1",
+      "releaseName": "CopypasteMeFrictionlessSharingBetweenDev 1.0.1",
+      "updatedAt": "2026-04-24T19:55:03.561Z",
+      "signing": {
+        "storeFile": "D:\\url to app\\backend\\data\\signing\\me.copypaste.copypaste\\upload-keystore.jks",
+        "storePassword": "e15eb4f15c614f70c6a4",
+        "keyAlias": "upload",
+        "keyPassword": "79113f5c4b8fd0aa2982",
+        "generated": true,
+        "createdAt": "2026-04-24T19:55:03.561Z"
+      }
+    },
+    "25e12edac5b33afc9892fe67d60f019cfea858a4": {
+      "appKey": "25e12edac5b33afc9892fe67d60f019cfea858a4",
+      "canonicalUrl": "https://kaido.to",
+      "sourceHost": "kaido.to",
+      "appName": "KaidoTo",
+      "slug": "kaido-to-kaido",
+      "androidPackage": "to.kaido.kaido",
+      "versionCode": 1,
+      "versionName": "1.0.1",
+      "releaseName": "KaidoTo 1.0.1",
+      "updatedAt": "2026-04-24T20:14:04.028Z",
+      "signing": {
+        "storeFile": "D:\\url to app\\backend\\data\\signing\\to.kaido.kaido\\upload-keystore.jks",
+        "storePassword": "ef83b738d5377c6bd446",
+        "keyAlias": "upload",
+        "keyPassword": "3d6e943349fbac9eaed3",
+        "generated": true,
+        "createdAt": "2026-04-24T20:14:04.027Z"
+      }
+    },
+    "3633e24c4d41c810e7b2a72929acadd819390aaa": {
+      "appKey": "3633e24c4d41c810e7b2a72929acadd819390aaa",
+      "canonicalUrl": "https://www.sejda.com",
+      "sourceHost": "sejda.com",
+      "appName": "Sejda Studio",
+      "slug": "sejda-com-sejda-studio",
+      "androidPackage": "com.sejda.sejda",
+      "versionCode": 10,
+      "versionName": "1.0.10",
+      "releaseName": "Sejda Studio 1.0.10",
+      "updatedAt": "2026-04-27T08:25:26.834Z",
+      "signing": {
+        "storeFile": "D:\\url to app\\backend\\data\\signing\\com.sejda.sejda\\upload-keystore.jks",
+        "storePassword": "0f8563b5d22d75d30781",
+        "keyAlias": "upload",
+        "keyPassword": "e0ad33c1ebd4e76aeb66",
+        "generated": true,
+        "createdAt": "2026-04-24T20:17:42.899Z"
+      }
+    },
+    "3bfc5caa51018386f50a5824e52db04ed6ceb2ae": {
+      "appKey": "3bfc5caa51018386f50a5824e52db04ed6ceb2ae",
+      "canonicalUrl": "https://nietcloud.niet.co.in",
+      "sourceHost": "nietcloud.niet.co.in",
+      "appName": "My App",
+      "slug": "nietcloud-niet-co-in-my-app",
+      "androidPackage": "in.co.niet.nietcloud.nietcloud",
+      "versionCode": 14,
+      "versionName": "1.0.14",
+      "releaseName": "My App 1.0.14",
+      "updatedAt": "2026-05-01T14:32:05.156Z",
+      "signing": {
+        "storeFile": "D:\\url to app\\backend\\data\\signing\\in.co.niet.nietcloud.nietcloud\\upload-keystore.jks",
+        "storePassword": "2627050891917c9b3eae",
+        "keyAlias": "upload",
+        "keyPassword": "7517a75c5881024f89d4",
+        "generated": true,
+        "createdAt": "2026-04-24T20:49:45.846Z"
+      }
+    },
+    "99b944001082753a74b59e1c13d86a5f6f48b43b": {
+      "appKey": "99b944001082753a74b59e1c13d86a5f6f48b43b",
+      "canonicalUrl": "https://www.apple.com",
+      "sourceHost": "apple.com",
+      "appName": "AppleIndia",
+      "slug": "apple-com-apple",
+      "androidPackage": "com.apple.apple",
+      "versionCode": 4,
+      "versionName": "1.0.4",
+      "releaseName": "AppleIndia 1.0.4",
+      "updatedAt": "2026-05-02T21:30:45.736Z",
+      "signing": {
+        "storeFile": "D:\\url to app\\backend\\data\\signing\\com.apple.apple\\upload-keystore.jks",
+        "storePassword": "85fcfa3a67b5694814c2",
+        "keyAlias": "upload",
+        "keyPassword": "cc14182f6ff10ac465a1",
+        "generated": true,
+        "createdAt": "2026-04-24T21:32:36.416Z"
+      }
+    },
+    "7b1528becef101ac35e55005286250ea0dd757ed": {
+      "appKey": "7b1528becef101ac35e55005286250ea0dd757ed",
+      "canonicalUrl": "https://news.ycombinator.com",
+      "sourceHost": "news.ycombinator.com",
+      "appName": "HackerNews",
+      "slug": "news-ycombinator-com-news",
+      "androidPackage": "com.ycombinator.news.news",
+      "versionCode": 1,
+      "versionName": "1.0.1",
+      "releaseName": "HackerNews 1.0.1",
+      "updatedAt": "2026-04-24T21:44:40.474Z",
+      "signing": null
+    },
+    "69c8529f3bae8e66f90583d8a953949caa0b6dac": {
+      "appKey": "69c8529f3bae8e66f90583d8a953949caa0b6dac",
+      "canonicalUrl": "https://richup.io",
+      "sourceHost": "richup.io",
+      "appName": "Richup",
+      "slug": "richup-io-richup",
+      "androidPackage": "io.richup.richup",
+      "versionCode": 1,
+      "versionName": "1.0.1",
+      "releaseName": "Richup 1.0.1",
+      "updatedAt": "2026-04-24T22:02:30.782Z",
+      "signing": {
+        "storeFile": "D:\\url to app\\backend\\data\\signing\\io.richup.richup\\upload-keystore.jks",
+        "storePassword": "038db07df263a742eacd",
+        "keyAlias": "upload",
+        "keyPassword": "bd8f92c46e95f04aed7e",
+        "generated": true,
+        "createdAt": "2026-04-24T22:02:30.782Z"
+      }
+    },
+    "0fe41cfe735585eaaf6cc2530246d851f2c1cc16": {
+      "appKey": "0fe41cfe735585eaaf6cc2530246d851f2c1cc16",
+      "canonicalUrl": "https://www.imdb.com",
+      "sourceHost": "imdb.com",
+      "appName": "My App",
+      "slug": "imdb-com-my-app",
+      "androidPackage": "com.imdb.myapp",
+      "versionCode": 4,
+      "versionName": "1.0.4",
+      "releaseName": "My App 1.0.4",
+      "updatedAt": "2026-05-01T19:23:46.295Z",
+      "signing": null
+    },
+    "cf06acda884f8c4e884c5f9f8cb4ae4a92ca17c7": {
+      "appKey": "cf06acda884f8c4e884c5f9f8cb4ae4a92ca17c7",
+      "canonicalUrl": "https://www.myntra.com",
+      "sourceHost": "myntra.com",
+      "appName": "flipkart.com",
+      "slug": "myntra-com-flipkart-com",
+      "androidPackage": "com.myntra.myntra",
+      "versionCode": 4,
+      "versionName": "1.0.4",
+      "releaseName": "flipkart.com 1.0.4",
+      "updatedAt": "2026-05-02T20:41:13.008Z",
+      "signing": null
+    },
+    "94a70d9e98bf51e7db5dbe4f6eb2f731371eecb0": {
+      "appKey": "94a70d9e98bf51e7db5dbe4f6eb2f731371eecb0",
+      "canonicalUrl": "https://www.flipkart.com",
+      "sourceHost": "flipkart.com",
+      "appName": "Flipkart",
+      "slug": "flipkart-com-flipkart",
+      "androidPackage": "com.flipkart.myntracom",
+      "versionCode": 5,
+      "versionName": "1.0.5",
+      "releaseName": "Flipkart 1.0.5",
+      "updatedAt": "2026-05-02T20:46:32.231Z",
+      "signing": null
+    },
+    "327c3fda87ce286848a574982ddd0b7c7487f816": {
+      "appKey": "327c3fda87ce286848a574982ddd0b7c7487f816",
+      "canonicalUrl": "https://example.com",
+      "sourceHost": "example.com",
+      "appName": "ExampleDomain",
+      "slug": "example-com-example",
+      "androidPackage": "com.example.example",
+      "versionCode": 1,
+      "versionName": "1.0.1",
+      "releaseName": "ExampleDomain 1.0.1",
+      "updatedAt": "2026-05-09T13:29:09.855Z",
+      "signing": null
+    },
+    "c545f312e86a4e606417a756078cbfdf40c27c85": {
+      "appKey": "c545f312e86a4e606417a756078cbfdf40c27c85",
+      "canonicalUrl": "https://app.joinsuperset.com",
+      "sourceHost": "app.joinsuperset.com",
+      "appName": "AppJoinsuperset",
+      "slug": "app-joinsuperset-com-app",
+      "androidPackage": "com.joinsuperset.app.app",
+      "versionCode": 1,
+      "versionName": "1.0.1",
+      "releaseName": "AppJoinsuperset 1.0.1",
+      "updatedAt": "2026-05-09T13:30:21.416Z",
+      "signing": null
+    }
+  }
+}

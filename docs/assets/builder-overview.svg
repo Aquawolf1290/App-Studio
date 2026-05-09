@@ -1,0 +1,64 @@
+<svg width="1600" height="980" viewBox="0 0 1600 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="980" rx="36" fill="#0B1220"/>
+  <rect x="36" y="36" width="1528" height="908" rx="28" fill="#F8FAFC"/>
+  <rect x="36" y="36" width="1528" height="84" rx="28" fill="#111827"/>
+  <circle cx="86" cy="78" r="10" fill="#F97316"/>
+  <circle cx="118" cy="78" r="10" fill="#FACC15"/>
+  <circle cx="150" cy="78" r="10" fill="#4ADE80"/>
+  <rect x="210" y="58" width="560" height="40" rx="20" fill="#1F2937"/>
+  <text x="240" y="84" fill="#E5E7EB" font-family="Segoe UI, Arial, sans-serif" font-size="20">AI Website to Native App Platform</text>
+  <rect x="72" y="156" width="268" height="748" rx="24" fill="#111827"/>
+  <text x="104" y="212" fill="#F9FAFB" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">App Studio</text>
+  <text x="104" y="242" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="18">Design once, preview anywhere</text>
+  <rect x="92" y="286" width="228" height="64" rx="18" fill="#2563EB"/>
+  <text x="122" y="327" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Design</text>
+  <rect x="92" y="368" width="228" height="64" rx="18" fill="#1F2937"/>
+  <text x="122" y="409" fill="#E5E7EB" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Navigation</text>
+  <rect x="92" y="450" width="228" height="64" rx="18" fill="#1F2937"/>
+  <text x="122" y="491" fill="#E5E7EB" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Plugins</text>
+  <rect x="92" y="532" width="228" height="64" rx="18" fill="#1F2937"/>
+  <text x="122" y="573" fill="#E5E7EB" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Export</text>
+  <rect x="380" y="156" width="858" height="748" rx="24" fill="#E2E8F0"/>
+  <rect x="412" y="188" width="794" height="72" rx="20" fill="#FFFFFF"/>
+  <rect x="440" y="206" width="356" height="36" rx="18" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="462" y="230" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="18">https://xtremexmartialarts.com</text>
+  <rect x="820" y="202" width="162" height="44" rx="16" fill="#111827"/>
+  <text x="853" y="230" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Improve</text>
+  <rect x="1000" y="202" width="92" height="44" rx="16" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="1026" y="230" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Both</text>
+  <rect x="1104" y="202" width="102" height="44" rx="16" fill="#2563EB"/>
+  <text x="1133" y="230" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Android</text>
+  <rect x="448" y="292" width="486" height="568" rx="32" fill="#DCE7F5"/>
+  <text x="616" y="344" fill="#1E293B" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700">Unified App Preview</text>
+  <rect x="560" y="372" width="264" height="438" rx="38" fill="#0F172A"/>
+  <rect x="572" y="384" width="240" height="414" rx="30" fill="#FFFFFF"/>
+  <rect x="596" y="422" width="192" height="128" rx="22" fill="url(#heroGrad)"/>
+  <text x="620" y="474" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">XtremeX</text>
+  <text x="620" y="506" fill="#DBEAFE" font-family="Segoe UI, Arial, sans-serif" font-size="16">Native commerce shell</text>
+  <rect x="596" y="574" width="88" height="88" rx="18" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="698" y="574" width="88" height="88" rx="18" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="596" y="676" width="190" height="56" rx="18" fill="#111827"/>
+  <text x="645" y="711" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Shop now</text>
+  <rect x="596" y="748" width="190" height="18" rx="9" fill="#E2E8F0"/>
+  <rect x="972" y="292" width="222" height="180" rx="24" fill="#FFFFFF"/>
+  <text x="1000" y="338" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">AI Strategy</text>
+  <text x="1000" y="376" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="18">Native reconstruction</text>
+  <text x="1000" y="404" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="18">Fallback only per screen</text>
+  <text x="1000" y="432" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="18">Brand styling preserved</text>
+  <rect x="972" y="492" width="222" height="180" rx="24" fill="#FFFFFF"/>
+  <text x="1000" y="538" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Production</text>
+  <text x="1000" y="576" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="18">Dedicated Android builder</text>
+  <text x="1000" y="604" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="18">APK + AAB export</text>
+  <text x="1000" y="632" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="18">Play Store asset pipeline</text>
+  <rect x="972" y="692" width="222" height="168" rx="24" fill="#FFFFFF"/>
+  <text x="1000" y="738" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Plugin-ready</text>
+  <text x="1000" y="776" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="18">Push notifications</text>
+  <text x="1000" y="804" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="18">Payments</text>
+  <text x="1000" y="832" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="18">Analytics + offline mode</text>
+  <defs>
+    <linearGradient id="heroGrad" x1="596" y1="422" x2="788" y2="550" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+</svg>

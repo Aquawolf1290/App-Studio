@@ -1,0 +1,20 @@
+{
+  "name": "generated-website-app-template",
+  "version": "1.0.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "build:apk": "eas build --platform android --profile preview",
+    "build:aab": "eas build --platform android --profile production"
+  },
+  "dependencies": {
+    "@react-navigation/bottom-tabs": "^7.4.2",
+    "@react-navigation/native": "^7.1.9",
+    "expo": "^54.0.0",
+    "react": "19.1.0",
+    "react-native": "0.81.0",
+    "react-native-webview": "^13.12.5"
+  }
+}

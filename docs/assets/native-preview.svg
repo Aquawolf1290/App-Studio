@@ -1,0 +1,35 @@
+<svg width="1300" height="960" viewBox="0 0 1300 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1300" height="960" rx="36" fill="#E2E8F0"/>
+  <text x="92" y="110" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700">Native Preview System</text>
+  <text x="92" y="154" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="24">Shared component tree, shared state, consistent Android and iOS rendering.</text>
+  <rect x="120" y="220" width="430" height="640" rx="46" fill="#0F172A"/>
+  <rect x="138" y="238" width="394" height="604" rx="36" fill="#FFFFFF"/>
+  <rect x="288" y="252" width="96" height="10" rx="5" fill="#334155"/>
+  <text x="172" y="302" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">iOS Preview</text>
+  <rect x="172" y="332" width="326" height="154" rx="24" fill="url(#phoneHero)"/>
+  <text x="196" y="390" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">Brand-preserved home</text>
+  <text x="196" y="426" fill="#DBEAFE" font-family="Segoe UI, Arial, sans-serif" font-size="18">Hero, CTA, color, spacing, and product rhythm</text>
+  <rect x="172" y="516" width="154" height="110" rx="22" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="344" y="516" width="154" height="110" rx="22" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="172" y="648" width="326" height="60" rx="18" fill="#111827"/>
+  <text x="278" y="686" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Open App</text>
+  <rect x="172" y="730" width="326" height="16" rx="8" fill="#E2E8F0"/>
+  <rect x="750" y="220" width="430" height="640" rx="46" fill="#0F172A"/>
+  <rect x="768" y="238" width="394" height="604" rx="36" fill="#FFFFFF"/>
+  <circle cx="965" cy="258" r="11" fill="#1E293B"/>
+  <text x="802" y="302" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Android Preview</text>
+  <rect x="802" y="332" width="326" height="154" rx="24" fill="url(#phoneHero)"/>
+  <text x="826" y="390" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">Same design by default</text>
+  <text x="826" y="426" fill="#DBEAFE" font-family="Segoe UI, Arial, sans-serif" font-size="18">Only chrome and status bar change when enabled</text>
+  <rect x="802" y="516" width="154" height="110" rx="22" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="974" y="516" width="154" height="110" rx="22" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="802" y="648" width="326" height="60" rx="18" fill="#111827"/>
+  <text x="908" y="686" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Open App</text>
+  <rect x="802" y="730" width="326" height="16" rx="8" fill="#E2E8F0"/>
+  <defs>
+    <linearGradient id="phoneHero" x1="172" y1="332" x2="1128" y2="486" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,54 @@
+<svg width="1600" height="920" viewBox="0 0 1600 920" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="920" rx="36" fill="#0F172A"/>
+  <text x="80" y="110" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700">Agent Workflow</text>
+  <text x="80" y="152" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="24">An n8n-style pipeline for website parsing, semantic mapping, native rendering, and build export.</text>
+  <rect x="80" y="240" width="210" height="110" rx="24" fill="#1D4ED8"/>
+  <text x="118" y="286" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">URL Input</text>
+  <text x="118" y="318" fill="#DBEAFE" font-family="Segoe UI, Arial, sans-serif" font-size="18">User submits website</text>
+  <rect x="358" y="240" width="230" height="110" rx="24" fill="#111827" stroke="#334155"/>
+  <text x="390" y="286" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Supervisor</text>
+  <text x="390" y="318" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="18">Routes state across agents</text>
+  <rect x="656" y="118" width="230" height="110" rx="24" fill="#FFFFFF"/>
+  <text x="690" y="164" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">Analyzer Agent</text>
+  <text x="690" y="196" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="17">DOM + metadata + links</text>
+  <rect x="656" y="258" width="230" height="110" rx="24" fill="#FFFFFF"/>
+  <text x="680" y="304" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">Structure Agent</text>
+  <text x="680" y="336" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="17">App sections + hierarchy</text>
+  <rect x="656" y="398" width="230" height="110" rx="24" fill="#FFFFFF"/>
+  <text x="672" y="444" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">Semantic Agent</text>
+  <text x="672" y="476" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="17">Products, cart, hero, forms</text>
+  <rect x="656" y="538" width="230" height="110" rx="24" fill="#FFFFFF"/>
+  <text x="688" y="584" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">Data Agent</text>
+  <text x="688" y="616" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="17">APIs, fetches, Shopify JSON</text>
+  <rect x="656" y="678" width="230" height="110" rx="24" fill="#FFFFFF"/>
+  <text x="670" y="724" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">Navigation Agent</text>
+  <text x="670" y="756" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="17">Tabs, stacks, detail routes</text>
+  <rect x="980" y="258" width="230" height="110" rx="24" fill="#0EA5E9"/>
+  <text x="1018" y="304" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">UI Mapper</text>
+  <text x="1018" y="336" fill="#E0F2FE" font-family="Segoe UI, Arial, sans-serif" font-size="17">Native block schema</text>
+  <rect x="980" y="430" width="230" height="110" rx="24" fill="#0EA5E9"/>
+  <text x="1002" y="476" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">Optimization</text>
+  <text x="1002" y="508" fill="#E0F2FE" font-family="Segoe UI, Arial, sans-serif" font-size="17">Fallback rules + performance</text>
+  <rect x="980" y="602" width="230" height="110" rx="24" fill="#0EA5E9"/>
+  <text x="1008" y="648" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">Code Generator</text>
+  <text x="1008" y="680" fill="#E0F2FE" font-family="Segoe UI, Arial, sans-serif" font-size="17">JSON into app template</text>
+  <rect x="1304" y="344" width="220" height="110" rx="24" fill="#7C3AED"/>
+  <text x="1338" y="390" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">Preview + Build</text>
+  <text x="1338" y="422" fill="#E9D5FF" font-family="Segoe UI, Arial, sans-serif" font-size="17">Android, iOS, PWA outputs</text>
+  <path d="M290 295H358" stroke="#60A5FA" stroke-width="8" stroke-linecap="round"/>
+  <path d="M588 295H656" stroke="#60A5FA" stroke-width="8" stroke-linecap="round"/>
+  <path d="M771 228V258" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M771 368V398" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M771 508V538" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M771 648V678" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M886 313H980" stroke="#38BDF8" stroke-width="8" stroke-linecap="round"/>
+  <path d="M1095 368V430" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M1095 540V602" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M1210 657H1304V399" stroke="#A78BFA" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="771" cy="228" r="8" fill="#F8FAFC"/>
+  <circle cx="771" cy="368" r="8" fill="#F8FAFC"/>
+  <circle cx="771" cy="508" r="8" fill="#F8FAFC"/>
+  <circle cx="771" cy="648" r="8" fill="#F8FAFC"/>
+  <circle cx="1095" cy="368" r="8" fill="#F8FAFC"/>
+  <circle cx="1095" cy="540" r="8" fill="#F8FAFC"/>
+</svg>

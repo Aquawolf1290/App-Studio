@@ -1,0 +1,31 @@
+{
+  "name": "ai-website-to-app-backend",
+  "version": "1.0.0",
+  "description": "Agent-based backend for converting websites into React Native apps and PWAs.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.57",
+    "@langchain/openai": "^0.5.11",
+    "archiver": "^7.0.1",
+    "axios": "^1.9.0",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^4.21.2",
+    "firebase-admin": "^13.3.0",
+    "langchain": "^0.3.27",
+    "mongoose": "^8.15.0",
+    "morgan": "^1.10.0",
+    "sharp": "^0.34.5",
+    "uuid": "^11.1.0",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
